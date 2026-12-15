@@ -7,7 +7,11 @@ const publicPath = path.join(__dirname, 'public');
 const usersPath = path.join(__dirname, 'users.txt');
 
 app.use(express.static(publicPath));
-app.use(express.urlencoded({ extended: false }));
+app.use(express.urlencoded(
+    {
+    extended: false
+    }
+));
 
 function escapeHtml(text) {
     return text
