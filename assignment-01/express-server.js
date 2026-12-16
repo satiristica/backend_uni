@@ -21,11 +21,22 @@ function escapeHtml(text) {
 }
 
 app.get('/', (req, res) => {
-    res.send('<h1>Home Page</h1><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dignissim suscipit nunc quis varius.</p>');
+    res.send(
+    `
+    <h1>Home Page</h1>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dignissim suscipit nunc quis varius.</p>
+    `
+    );
 });
 
 app.get('/about', (req, res) => {
-    res.send('<h1>Group Members of SE-2539</h1><p>Aldiyar K.</p><p>Ilya K.</p><p>Abish A.</p>');
+    res.send(
+    `<h1>Group Members of SE-2539</h1>
+    <p>Aldiyar K.</p>
+    <p>Ilya K.</p>
+    <p>Abish A.</p>
+    `
+    );
 });
 
 app.get('/register', (req, res) => {
